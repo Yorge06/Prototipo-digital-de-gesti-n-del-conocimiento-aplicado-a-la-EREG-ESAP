@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prototipo Digital EREG – Yorgelis Blanco Morales</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#20252b;line-height:1.55}
+header{background:#17324d;color:white;padding:28px 18px} nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+nav button{border:0;padding:9px 12px;border-radius:7px;cursor:pointer} main{max-width:1000px;margin:22px auto;padding:0 14px}
+.card{background:white;padding:20px;margin:14px 0;border-radius:10px;box-shadow:0 1px 6px #0001}
+table{width:100%;border-collapse:collapse} th,td{border:1px solid #ccd3da;padding:9px;text-align:left;vertical-align:top} th{background:#e9eef2}
+.badge{display:inline-block;background:#e8eef5;padding:4px 8px;border-radius:12px;margin:2px;font-size:.85em}
+section{display:none} section.active{display:block} footer{text-align:center;padding:30px;color:#667}
+pre{background:#111827;color:#f3f4f6;padding:14px;overflow:auto;border-radius:8px}
+</style>
+<script>
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+</script></head>
+<body>
+<header><h1>Repositorio demostrativo EREG</h1><p>Plan aplicado de gestión del conocimiento · Trabajo individual</p>
+<nav>
+<button onclick="show('inicio')">Inicio</button><button onclick="show('recursos')">Recursos</button>
+<button onclick="show('metadatos')">Metadatos</button><button onclick="show('circuito')">Circuito</button>
+<button onclick="show('pgd')">PGD</button><button onclick="show('indicadores')">Indicadores</button>
+<button onclick="show('oaipmh')">OAI-PMH</button><button onclick="show('ia')">IA responsable</button>
+</nav></header>
+<main>
+<section id="inicio" class="active"><div class="card"><h2>Propósito</h2>
+<p>Este prototipo demuestra una estructura mínima para organizar y consultar conocimiento metodológico asociado a la EREG, sin publicar datos personales de participantes.</p>
+<p><b>Autora:</b> Yorgelis Blanco Morales<br><b>ORCID:</b> 0009-0003-5879-7390<br><b>Modalidad:</b> Trabajo individual</p>
+<span class="badge">Gestión del conocimiento</span><span class="badge">Gerencia Social</span><span class="badge">EREG</span><span class="badge">Protección de datos</span>
+</div></section>
+<section id="recursos"><div class="card"><h2>Repositorio de recursos</h2>
+<table><tr><th>ID</th><th>Recurso</th><th>Tipo</th><th>Acceso</th></tr>
+<tr><td>EREG-RM-001</td><td>Guía de planeación de encuentro EREG</td><td>Documento metodológico</td><td>Según autorización</td></tr>
+<tr><td>EREG-SI-001</td><td>Ficha de sistematización de aprendizajes</td><td>Plantilla</td><td>Institucional / restringido si contiene datos</td></tr>
+<tr><td>EREG-IN-001</td><td>Plantilla de seguimiento de indicadores</td><td>Hoja de cálculo</td><td>Institucional</td></tr>
+<tr><td>EREG-OD-001</td><td>Orientaciones para organización y almacenamiento</td><td>Guía</td><td>Institucional</td></tr>
+<tr><td>EREG-EV-001</td><td>Formato de evaluación y retroalimentación de un encuentro</td><td>Formulario/plantilla</td><td>Según autorización</td></tr>
+</table>
+<p><small>Todos son registros demostrativos y no contienen datos personales de participantes.</small></p></div></section>
+<section id="metadatos"><div class="card"><h2>Metadatos Dublin Core</h2>
+<table><tr><th>Elemento / Element</th><th>Valor / Value</th></tr>
+<tr><td>Título / Title</td><td>Guía de planeación de encuentro EREG – recurso metodológico</td></tr>
+<tr><td>Creador / Creator</td><td>Yorgelis Blanco Morales — ORCID 0009-0003-5879-7390</td></tr>
+<tr><td>Tema / Subject</td><td>EREG; acompañamiento psicosocial; gestión del conocimiento</td></tr>
+<tr><td>Descripción / Description</td><td>Recurso metodológico para apoyar la planeación de un encuentro grupal.</td></tr>
+<tr><td>Fecha / Date</td><td>2026</td></tr><tr><td>Tipo / Type</td><td>Recurso metodológico</td></tr>
+<tr><td>Formato / Format</td><td>application/pdf</td></tr><tr><td>Identificador / Identifier</td><td>EREG-RM-001</td></tr>
+<tr><td>Idioma / Language</td><td>es</td></tr><tr><td>Derechos / Rights</td><td>Uso según autorización institucional y derechos de autor</td></tr>
+<tr><td>Licencia / License</td><td>CC BY-NC-SA 4.0, cuando legalmente corresponda y exista autorización</td></tr></table></div></section>
+<section id="circuito"><div class="card"><h2>Circuito del conocimiento</h2>
+<p style="font-size:1.15em"><b>Generación → Validación → Organización → Almacenamiento → Publicación/Circulación → Consulta/Uso → Seguimiento → Retroalimentación</b></p></div></section>
+<section id="pgd"><div class="card"><h2>Plan de Gestión de Datos</h2>
+<ul><li>Clasificar recursos según nivel de acceso.</li><li>No publicar nombres, identificaciones, teléfonos, direcciones, fotografías identificables ni historias individuales.</li><li>Conservar documentos maestros en espacios institucionales seguros.</li><li>Usar control de versiones y respaldos.</li><li>Revisar protección de datos antes de publicar.</li><li>Aplicar licencias solo cuando exista autorización para hacerlo.</li></ul></div></section>
+<section id="indicadores"><div class="card"><h2>Tablero básico</h2>
+<table><tr><th>Indicador</th><th>Meta de diseño</th></tr>
+<tr><td>Cobertura de organización documental</td><td>≥ 90%</td></tr><tr><td>Disponibilidad de recursos autorizados</td><td>≥ 80%</td></tr>
+<tr><td>Tasa de consulta</td><td>≥ 70%</td></tr><tr><td>Tasa de reutilización</td><td>≥ 40%</td></tr>
+<tr><td>Calidad de metadatos</td><td>≥ 95%</td></tr><tr><td>Revisión de protección de datos antes de publicación</td><td>100%</td></tr></table></div></section>
+<section id="oaipmh"><div class="card"><h2>Simulación de interoperabilidad OAI-PMH</h2>
+<p>El prototipo simula la idea de exponer metadatos para que otro servicio compatible pueda recolectarlos. No se presenta un servidor OAI-PMH real.</p>
+<pre>&lt;record&gt;
+  &lt;title&gt;Guía de planeación de encuentro EREG&lt;/title&gt;
+  &lt;creator&gt;Yorgelis Blanco Morales&lt;/creator&gt;
+  &lt;date&gt;2026&lt;/date&gt;
+  &lt;format&gt;application/pdf&lt;/format&gt;
+  &lt;identifier&gt;EREG-RM-001&lt;/identifier&gt;
+&lt;/record&gt;</pre></div></section>
+<section id="ia"><div class="card"><h2>Declaración de uso responsable de IA</h2>
+<p>La IA se utiliza como apoyo para organizar ideas, revisar redacción y estructurar contenidos. La autora conserva la responsabilidad sobre la selección de información, validación, interpretación y producto final. No se incorporan datos personales o información sensible de participantes.</p>
+<p>Principios: supervisión humana, privacidad, transparencia, trazabilidad y prevención de daños.</p></div></section>
+</main><footer>Prototipo académico · Yorgelis Blanco Morales · ORCID 0009-0003-5879-7390 · 2026</footer>
+</body></html>
